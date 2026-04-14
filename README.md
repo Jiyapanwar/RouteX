@@ -1,97 +1,66 @@
-# RouteX
+# 🚖 RouteX — Ride Hailing Application
 
-This repository contains the implementation of RouteX, a ride-hailing application built using the MERN (MongoDB, Express.js, React, Node.js) stack. The project simulates key features of a transportation platform, including user and driver registration, ride booking, real-time tracking, and payment processing.
+RouteX is a full-stack ride-hailing platform inspired by modern transportation apps. It allows users to book rides, drivers to manage trips, and both to interact in real time through a smooth and responsive interface.
 
----
-
-## Features
-
-- **User and Driver Registration**
-  - Users and drivers can sign up with personal and vehicle details.
-- **Login and Authentication**
-  - Secure login using JWT-based authentication.
-- **Ride Booking**
-  - Users can book rides by specifying pickup and drop-off locations.
-- **Real-time Tracking**
-  - Track rides in real-time using live location updates.
-- **Ride Management**
-  - Drivers can accept or reject rides.
-- **OTP Verification**
-  - Secure ride start with OTP-based validation.
-- **Fare Estimation**
-  - Calculate ride fares based on distance and vehicle type.
-- **Payment Processing**
-  - Support for online and cash payments.
-- **Recent Trip History**
-  - View past trips for both users and drivers.
+Built using the MERN stack, the project focuses on real-time communication, secure authentication, and scalable architecture.
 
 ---
 
-## Tech Stack
+## ✨ Features
 
-### Frontend:
-- **React.js**: For building the user interface.
-- **CSS**: For styling the components.
-- **GoMaps API**: For location and map functionalities.
-- **Framer Motion**: For smooth animations and enhanced UI transitions.
+### 👤 User
 
-### Backend:
-- **Node.js**: For server-side logic.
-- **Express.js**: For handling API endpoints.
-- **MongoDB**: For database storage.
-- **Multer**: For handling file uploads (e.g., driver identity proofs).
+- Register and login securely
+- Book rides with pickup & drop locations
+- Get fare estimation before booking
+- Track rides in real time
+- Make payments (cash / online)
+- View trip history
 
-### Additional Libraries:
-- **Axios**: For making HTTP requests.
-- **JWT**: For authentication and authorization.
-- **Socket.io**: For real-time location updates.
+### 🚗 Driver (Captain)
 
----
-### Project Snippets
-
-### Landing Page
-<video controls src="./Frontend/Snippets/Landing Page.mp4" title="Title"></video>
-
-### User Login Page
-![alt text](./Frontend/Snippets/image.png)
-
-### Captain login Page
-![alt text](./Frontend/Snippets/image-2.png)
-
-### User Dashboard
-![alt text](./Frontend/Snippets/image-1.png)
-
-### Ride Options
-![alt text](./Frontend/Snippets/image-3.png)
-
-### Captain Popup For Ride
-![alt text](./Frontend/Snippets/image-4.png)
-
-### Captain otp for Starting Ride
-![alt text](./Frontend/Snippets/image-5.png)
-
-### Rider Details 
-![alt text](./Frontend/Snippets/image-6.png)
-
-### Captain Map
-![alt text](./Frontend/Snippets/image-7.png)
-
-### User Map
-![alt text](./Frontend/Snippets/image-8.png)
-
-### User Payment With rating
-![alt text](./Frontend/Snippets/payment.png)
-
-### Sos Form for user
-![alt text](./Frontend/Snippets/sos-form.png)
-
-
-
+- Register with personal and vehicle details
+- Accept or reject ride requests
+- Start rides using OTP verification
+- Navigate routes with live tracking
+- View ride and earnings details
 
 ---
 
+## ⚙️ Tech Stack
 
+### Frontend
 
+- React.js
+- CSS
+- Framer Motion
+- GoMaps API
+
+### Backend
+
+- Node.js
+- Express.js
+- MongoDB
+- Multer
+
+### Tools & Libraries
+
+- Axios
+- JWT (Authentication)
+- Socket.io (Real-time communication)
+
+---
+
+## 🧠 Highlights
+
+- Real-time ride tracking using WebSockets
+- Secure authentication with JWT
+- Modular backend architecture
+- Event-driven communication between user and driver
+
+---
+
+---
 
 ## Installation
 
@@ -103,16 +72,19 @@ This repository contains the implementation of RouteX, a ride-hailing applicatio
 ### Steps to Run Locally
 
 1. Clone the repository:
+
    ```bash
    git clone <repository-url>
    ```
 
 2. Navigate to the project directory:
+
    ```bash
    cd uber-project
    ```
 
 3. Set up the backend:
+
    - Navigate to the `backend` directory:
      ```bash
      cd backend
@@ -133,6 +105,7 @@ This repository contains the implementation of RouteX, a ride-hailing applicatio
      ```
 
 4. Set up the frontend:
+
    - Navigate to the `frontend` directory:
      ```bash
      cd ../frontend
@@ -191,8 +164,4 @@ uber-project/
 - **Live Tracking Page**
 - **Payment Page**
 
-
 ---
-
-
-
